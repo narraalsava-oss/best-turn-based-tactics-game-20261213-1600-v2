@@ -1,0 +1,26 @@
+/* styles.css — the stage: one 1280x800 canvas, centred, nothing else. */
+* { box-sizing: border-box; }
+html, body {
+  margin: 0; padding: 0; min-height: 100%;
+  background: radial-gradient(1200px 700px at 50% 30%, #1d3342 0%, #0c171f 70%);
+  font-family: system-ui, sans-serif;
+}
+#stage {
+  min-height: 100vh;
+  display: flex; flex-direction: column;
+  align-items: center; justify-content: center;
+  padding: 0;
+}
+#game {
+  width: min(1280px, 100vw, calc(100vh * 1.6));
+  height: auto;
+  aspect-ratio: 1280 / 800;
+  border-radius: 10px;
+  box-shadow: 0 18px 60px rgba(0, 0, 0, 0.6);
+  cursor: pointer;
+  touch-action: manipulation;
+}
+#status {
+  position: absolute; width: 1px; height: 1px;
+  overflow: hidden; clip: rect(0 0 0 0); white-space: pre-wrap;
+}

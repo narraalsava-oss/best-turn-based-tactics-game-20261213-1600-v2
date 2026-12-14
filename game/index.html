@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tidebound Bastion — turn-based tactics</title>
+<link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="game" width="1280" height="800"
+    aria-label="Tidebound Bastion: a turn-based tactics game. Five lantern-wardens defend tide-beacons from silt-wraiths whose attacks are telegraphed a turn ahead with red arrows. Click a warden, click a blue tile to move, click a foe to read the damage forecast with its hit-chance breakdown, then click again to strike. E ends the turn, C opens the campaign map, roster and relic choice."></canvas>
+  <p id="status" role="status" aria-live="polite"></p>
+</main>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
